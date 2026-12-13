@@ -39,6 +39,8 @@ The platform combines **two operational** in-house ITMS measurement inserts (**L
 4.  **Pyroelectric & Ferroelectric Characterisation:** Pyroelectric current to the fA level (**Keithley 6517B**), high-voltage poling up to **10 kV** (**SRS PS365**), and **P–E loops** (**Radiant Technologies Precision Multiferroic II**).
 5.  **Broadband Impedance Spectroscopy:** **Novocontrol Alpha-AN + ZG4** (`3 µHz – 20 MHz`; `1 MHz – 3 GHz` with Network Analyzer; impedance `10 mΩ – 100 TΩ`; `tan δ` resolution `10⁻⁵`; `ε′`, `ε″`, electric modulus, AC conductivity, `C–V`) across **4 – 1400 K** (CCR `4 – 325 K`, LN₂ gas flow `115 – 400 K`, high-temperature attachment `RT – 1400 K`).
 
+**Platforms & Systems:** [Closed-Cycle Refrigerator (CCR)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/ccr.md) · [Instrument Rack](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/instrument_rack.md) · [Novocontrol Broadband Impedance Upgrade](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/novocontrol_upgrade.md)
+
 **Instrument Cluster:** Keithley 2400, 6221, 2182, 6517B · Keysight E4980A · Lake Shore 350 / 340 · SR830 Lock-In Amplifier · SRS PS365 HV Supply · Radiant Technologies Precision Multiferroic II Ferroelectric Tester · Digital Oscilloscope · Novocontrol Alpha-AN + ZG4.
 
 ## 3. Measurement Inserts

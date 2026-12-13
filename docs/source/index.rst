@@ -17,6 +17,14 @@
 
 .. toctree::
    :maxdepth: 2
+   :caption: Platforms & Systems:
+
+   ccr
+   instrument_rack
+   novocontrol_upgrade
+
+.. toctree::
+   :maxdepth: 2
    :caption: Reference:
 
    instrument_manuals
