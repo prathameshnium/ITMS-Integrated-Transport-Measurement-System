@@ -18,27 +18,26 @@ on:
       - 'README.md'
       - 'llms.txt'
       - '.github/workflows/sphinx-build.yml'
-  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
+# Least-privilege default; Pages write permissions are scoped to the deploy job only
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
-# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
+# Cancel superseded PR builds immediately without contending with main Pages deploys
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('pages-pr-{0}', github.event.pull_request.number) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Setup Python
         uses: actions/setup-python@v7
@@ -48,13 +47,11 @@ jobs:
           cache-dependency-path: 'docs/requirements.txt'
 
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r docs/requirements.txt
+        run: pip install --no-compile --prefer-binary -r docs/requirements.txt
 
       - name: Build Sphinx HTML documentation
         run: |
-          sphinx-build -b html --keep-going docs/source docs/build/html
+          sphinx-build -b html -j auto --keep-going docs/source docs/build/html
           # Prevent GitHub from hiding folders starting with underscores
           touch docs/build/html/.nojekyll
 
@@ -66,12 +63,15 @@ jobs:
 
   deploy:
     if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-24.04
-    needs: build
-    timeout-minutes: 10
     steps:
       - name: Deploy to GitHub Pages
         id: deployment

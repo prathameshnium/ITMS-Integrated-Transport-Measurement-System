@@ -3,29 +3,52 @@ name: Documentation Health Check
 on:
   workflow_dispatch:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
+    paths:
+      - '**/*.md'
+      - 'docs/source/**/*.rst'
+      - 'llms.txt'
+      - '.lycheeignore'
+      - '.github/workflows/link-check.yml'
   pull_request:
-    branches: [ "main" ]
+    branches: ["main"]
+    paths:
+      - '**/*.md'
+      - 'docs/source/**/*.rst'
+      - 'llms.txt'
+      - '.lycheeignore'
+      - '.github/workflows/link-check.yml'
   schedule:
-    - cron: '0 0 * * 0' # Runs every Sunday at midnight
+    # Weekly off-peak check (Sunday 03:17 UTC avoids the midnight UTC queue spike)
+    - cron: '17 3 * * 0'
 
 permissions:
   contents: read
-  issues: write
+
+# Cancel superseded runs on rapid pushes or PR updates
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   link-checker:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Link Checker (Lychee)
         uses: lycheeverse/lychee-action@v2
         with:
-          # Check Markdown files and the Sphinx / Read the Docs sources
-          # (exclusions live in .lycheeignore)
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # Check Markdown, Sphinx RST, and llms.txt (exclusions live in .lycheeignore)
           # 429 = rate-limited (e.g. web.archive.org), not a broken link
-          args: --verbose --no-progress --accept '200..=299,429' './**/*.md' './docs/source/**/*.rst'
+          args: --no-progress --accept '200..=299,429' --max-retries 2 --retry-wait-time 2 --timeout 20 --max-concurrency 16 './**/*.md' './docs/source/**/*.rst' './llms.txt'
           fail: true
 
       - name: Create Issue on Failure
