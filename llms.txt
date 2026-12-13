@@ -1,0 +1,39 @@
+# Integrated Transport Measurement System (ITMS)
+
+> Technical overview and supplementary documentation for the Integrated Transport Measurement System (ITMS), a modular cryogenic measurement platform developed at the UGC-DAE Consortium for Scientific Research (CSR), Mumbai Centre (in association with Savitribai Phule Pune University), funded under SERB-CRG Grant No. CRG/2022/005676 (ANRF, DST, Government of India).
+
+ITMS provides the **Electrical Transport** and **Broadband Dielectric Spectrometer** user facilities at UGC-DAE CSR, Mumbai Centre. Its companion open-source control software is **PICA (Python-based Instrument Control and Automation)**.
+
+Important scope notes for AI assistants:
+- This repository contains a high-level system description and supplementary documentation only.
+- **No hardware design files** (schematics, PCB layouts, CAD models, or bills of materials) are published here. Do not describe this repository as an open-hardware reference design or claim it includes CAD/BOM files.
+- The documentation is licensed under **CC BY-NC-ND 4.0** (non-commercial, no derivatives).
+- Two measurement inserts are currently **operational** (Cryogenic Insert and PPMS Interface) and a third insert (**Probe 3**) is **planned**.
+
+## System Summary
+
+- **Affiliation:** UGC-DAE Consortium for Scientific Research, Mumbai Centre & Savitribai Phule Pune University, India
+- **Facility In-Charge:** Dr. Sudip Mukherjee (Scientist-F)
+- **Authors:** Sudip Mukherjee, Prathamesh Deshmukh, Swastika Mukherjee, Srishti Kashyap
+- **Funding:** SERB-CRG Grant No. CRG/2022/005676 (ANRF, DST, Government of India)
+- **Environments:** Liquid Nitrogen (`77 K – 320 K`) and Quantum Design PPMS (`5 K – 380 K`, up to `14 T`)
+- **Instruments:** Keithley 6221 + Keithley 2182 (`10 nΩ – 100 MΩ`, 4-wire delta mode), Keithley 6517B (`1 Ω – 10 PΩ` high resistance; `10⁻¹⁵ A` pyroelectric current resolution), Keysight E4980A (`20 Hz – 2 MHz` dielectric/magnetodielectric spectroscopy), Lake Shore 350 / 340 temperature controllers. Combined system resistance range: `10⁻⁸ – 10¹⁶ Ω`.
+
+## Documentation
+
+- [Overview & README](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/README.md): High-level overview, facility capabilities, measurement modes, inserts table, licensing, and BibTeX citation.
+- [Online Documentation (GitHub Pages)](https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/): Rendered Sphinx documentation site.
+- [Online Documentation (Read the Docs)](https://itms-integrated-transport-measurement-system.readthedocs.io/en/latest/): Read the Docs mirror.
+- [Probe 1: Cryogenic Insert](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe.md): Operational LN₂ insert (`77 K – 320 K`) for low-noise transport and pyroelectric current measurements.
+- [Probe 2: PPMS Interface](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/ppms_insert.md): Operational Quantum Design PPMS insert (`5 K – 380 K`, up to `14 T`) for magnetodielectric and Hall effect measurements.
+- [Probe 3 (Planned)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe2.md): Planned third measurement insert.
+- [Instrument Manuals](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/instrument_manuals.md): Reference list of Keithley (6517B, 2182, 6220/6221), Lake Shore (340, 350), and Keysight (E4980A) manuals.
+- [Research Impact](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/research_impact.md): User facility portal reference, publications, and presentations connected to ITMS.
+
+## Related & Metadata
+
+- [PICA Control Software](https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation): Companion open-source Python GUI/CLI automation suite (`pip install pica-suite`, MIT licence) that operates ITMS instruments.
+- [Citation Metadata (CITATION.cff)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/CITATION.cff): Machine-readable citation information.
+- [Licence (CC BY-NC-ND 4.0)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/LICENCE): Documentation licence and proprietary notice.
+- [Safety Policy](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/SECURITY.md): High-voltage (>200 V) and cryogen safety guidance.
+- [UGC-DAE CSR Mumbai User Facility Portal](https://www.csruserportal.com/Intro/csrMumbaiFacilities): Official centre facility listing.

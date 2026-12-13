@@ -1,4 +1,4 @@
-# The following lines list known AI, data-scraping, and plagiarism-checking crawlers.
+# The following lines list known AI training, data-scraping, and plagiarism-checking crawlers.
 # They are disallowed to prevent content from being used for AI training and to avoid
 # incorrect plagiarism flags on original academic and written work.
 User-agent: AnthropicAI
@@ -31,14 +31,11 @@ User-agent: Applebot
 User-agent: Applebot-Extended
 User-agent: Bytespider
 User-agent: CCBot
-User-agent: ChatGPT-User
-User-agent: Claude-Web
 User-agent: ClaudeBot
 User-agent: cohere-ai
 User-agent: cohere-training-data-crawler
 User-agent: Crawlspace
 User-agent: Diffbot
-User-agent: DuckAssistBot
 User-agent: FacebookBot
 User-agent: FriendlyCrawler
 User-agent: Google-Extended
@@ -54,12 +51,9 @@ User-agent: ISSCyberRiskCrawler
 User-agent: Kangaroo Bot
 User-agent: Meta-ExternalAgent
 User-agent: Meta-ExternalFetcher
-User-agent: OAI-SearchBot
 User-agent: omgili
 User-agent: omgilibot
 User-agent: PanguBot
-User-agent: PerplexityBot
-User-agent: Perplexity-User-Agent
 User-agent: PetalBot
 User-agent: Scrapy
 User-agent: SemrushBot-OCOB
@@ -73,7 +67,21 @@ User-agent: YouBot
 User-agent: yandex
 Disallow: /
 
-# Allow all other user agents to crawl the documentation pages.
+# Allow live AI search and user-triggered citation assistants to read only
+# llms.txt so ITMS is summarized and cited accurately, while blocking the rest.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Claude-Web
+User-agent: PerplexityBot
+User-agent: Perplexity-User-Agent
+User-agent: DuckAssistBot
+Allow: /llms.txt
+Allow: /en/latest/llms.txt
+Disallow: /
+
+# Allow all other user agents (e.g. Googlebot, Bingbot) to crawl the documentation pages.
 # Disallow raw Sphinx source files copied into /_sources/.
 User-agent: *
 Disallow: /_sources/

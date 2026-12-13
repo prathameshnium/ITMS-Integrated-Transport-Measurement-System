@@ -104,5 +104,5 @@ html_theme_options = {
 html_static_path = ['_static']
 
 # robots.txt keeps the site's crawler policy consistent across GitHub Pages
-# and Read the Docs
-html_extra_path = ['robots.txt']
+# and Read the Docs; llms.txt provides a concise AI-readable summary at /llms.txt
+html_extra_path = ['robots.txt', '../../llms.txt']
