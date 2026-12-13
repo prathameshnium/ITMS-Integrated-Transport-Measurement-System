@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: "Research output connected to ITMS, the Integrated Transport Measurement System at the UGC-DAE Consortium for Scientific Research, Mumbai Centre, which provides the electrical transport and broadband dielectric spectroscopy user facilities."
+    description: "Research output, citations, and presentations connected to ITMS at UGC-DAE CSR, Mumbai Centre (electrical transport and broadband dielectric user facility)."
     keywords: "ITMS research impact, ITMS citations, UGC-DAE CSR Mumbai, user facility, electrical transport measurements, broadband dielectric spectroscopy, cryogenic measurements"
 ---
 
@@ -35,7 +35,7 @@ The ITMS provides the **Electrical Transport** and
 | Measurement support: ITMS used, data not published  | 0     |
 | Papers citing ITMS                                  | 0     |
 
-*Last updated: 2026-10-21*
+*Last updated: 2026-12-14*
 
 <!--
 Entry template, newest first:
@@ -68,3 +68,13 @@ publication.
 Papers that cite ITMS (this repository or its documentation).
 
 *None listed yet.*
+
+---
+
+## Presentations
+
+Talks and posters where ITMS was presented or featured.
+
+- Prathamesh K. Deshmukh (2026). Oral presentation featuring the in-house
+  ITMS/CCR measurement platform and the PICA automation suite. *Research
+  Scholars' Workshop (RSW-2026)*, UGC-DAE CSR Annual Science Day, Indore, 10 Dec 2026.

@@ -9,17 +9,15 @@ import os
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'Integrated Transport Measurement System (ITMS)'
-copyright = '2026, UGC DAE Consortium for Scientific Research, Mumbai Centre'
+copyright = '2026, UGC-DAE Consortium for Scientific Research, Mumbai Centre'
 author = 'Dr. Sudip Mukherjee, Prathamesh Deshmukh, Swastika Mukherjee and Srishti Kashyap'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
 extensions = [
-    'sphinx.ext.autodoc',
-    'sphinx.ext.napoleon',
-    'sphinx.ext.mathjax',
     'myst_parser',           # For Markdown support
+    'sphinx_rtd_theme',      # Read the Docs theme
     'sphinx_sitemap',        # Generates sitemap.xml for search engines
     'sphinxext.opengraph',   # Open Graph / social-preview meta tags
 ]
@@ -74,7 +72,7 @@ ogp_site_url = html_baseurl
 ogp_site_name = 'ITMS — Integrated Transport Measurement System'
 ogp_image = html_baseurl + '_static/UGC_DAE_CSR_logo.png'
 ogp_type = 'website'
-ogp_description_length = 200
+ogp_description_length = 160
 ogp_enable_meta_description = True
 # Social-card images need matplotlib; the logo above is used instead
 ogp_social_cards = {'enable': False}
@@ -83,8 +81,11 @@ ogp_social_cards = {'enable': False}
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
 html_theme = 'sphinx_rtd_theme'
-html_title = 'Integrated Transport Measurement System'
+html_title = 'ITMS Documentation'
 html_short_title = 'ITMS Documentation'
+html_context = {
+    'site_url': html_baseurl,
+}
 
 # Sidebar branding (paths relative to this conf.py)
 html_logo = '_static/UGC_DAE_CSR_logo.png'

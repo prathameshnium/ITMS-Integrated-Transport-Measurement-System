@@ -1,0 +1,76 @@
+{#- Extends the sphinx_rtd_theme layout to:
+    1. Block plagiarism-detection and archive bots per page (works on both
+       GitHub Pages and Read the Docs, even where sub-path robots.txt is ignored),
+       while allowing standard search engines (Google, Bing, DuckDuckGo) to index.
+    2. Emit schema.org JSON-LD structured data for search-engine SEO. -#}
+{% extends "!layout.html" %}
+{% block extrahead %}
+{{ super() }}
+<meta name="Turnitin" content="noindex, nofollow, noarchive" />
+<meta name="TurnitinBot" content="noindex, nofollow, noarchive" />
+<meta name="iThenticate" content="noindex, nofollow, noarchive" />
+<meta name="Ouriginal" content="noindex, nofollow, noarchive" />
+<meta name="Urkund" content="noindex, nofollow, noarchive" />
+<meta name="DrillBit" content="noindex, nofollow, noarchive" />
+<meta name="DrillBitBot" content="noindex, nofollow, noarchive" />
+<meta name="UnicheckBot" content="noindex, nofollow, noarchive" />
+<meta name="PlagScan" content="noindex, nofollow, noarchive" />
+<meta name="Copyleaks" content="noindex, nofollow, noarchive" />
+<meta name="Compilatio" content="noindex, nofollow, noarchive" />
+<meta name="Scribbr-bot" content="noindex, nofollow, noarchive" />
+<meta name="ia_archiver" content="noindex, nofollow, noarchive" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "name": "Integrated Transport Measurement System (ITMS)",
+  "alternateName": "ITMS",
+  "headline": "Integrated Transport Measurement System (ITMS) — Modular Cryogenic Measurement Platform",
+  "description": "Technical overview of the Integrated Transport Measurement System (ITMS) at UGC-DAE CSR, Mumbai Centre: modular cryogenic platform for ultra-low to high-impedance electrical transport, pyroelectric, and broadband dielectric/magnetodielectric measurements in LN2 (77-320 K) and QD PPMS (5-380 K, 14 T) environments.",
+  "inLanguage": "en",
+  "url": "{{ site_url }}",
+  "image": "{{ site_url }}_static/UGC_DAE_CSR_logo.png",
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "sameAs": [
+    "https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System",
+    "https://itms-integrated-transport-measurement-system.readthedocs.io/en/latest/",
+    "https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/"
+  ],
+  "isRelatedTo": {
+    "@type": "SoftwareSourceCode",
+    "name": "PICA: Python Instrument Control and Automation",
+    "url": "https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation"
+  },
+  "keywords": "ITMS, Integrated Transport Measurement System, cryogenic measurement, electrical transport, delta mode, Keithley 6221, Keithley 2182, Keithley 6517B, Keysight E4980A, Lake Shore 350, high impedance, pyroelectric current, dielectric spectroscopy, magnetodielectric, PPMS, liquid nitrogen, UGC-DAE CSR Mumbai",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Sudip Mukherjee",
+      "sameAs": "https://orcid.org/0000-0003-4734-9157"
+    },
+    {
+      "@type": "Person",
+      "name": "Prathamesh Deshmukh",
+      "sameAs": "https://orcid.org/0009-0008-3278-0837"
+    },
+    {
+      "@type": "Person",
+      "name": "Swastika Mukherjee"
+    },
+    {
+      "@type": "Person",
+      "name": "Srishti Kashyap"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "UGC-DAE Consortium for Scientific Research, Mumbai Centre",
+    "url": "https://www.csr.res.in/Mumbai_Centre"
+  },
+  "funder": {
+    "@type": "Organization",
+    "name": "Anusandhan National Research Foundation (ANRF) / Science and Engineering Research Board (SERB)"
+  }
+}
+</script>
+{% endblock %}

@@ -1,8 +1,8 @@
 ---
 myst:
   html_meta:
-    description: "Reference list of instrument manuals and datasheets for the instruments used in ITMS — Keithley 6221, 2182A, 6517B and Keysight E4980A."
-    keywords: "instrument manuals, Keithley 6221 manual, Keithley 2182A manual, Keithley 6517B manual, Keysight E4980A data sheet, low level measurements"
+    description: "Reference list of instrument manuals and datasheets for the instruments used in ITMS — Keithley 6221, 2182, 6517B, Keysight E4980A, and Lake Shore 340/350."
+    keywords: "instrument manuals, Keithley 6221 manual, Keithley 2182 manual, Keithley 6517B manual, Keysight E4980A data sheet, Lake Shore 340 manual, Lake Shore 350 manual, low level measurements"
 ---
 
 # Instrument Manuals and Reference Documents
@@ -25,6 +25,7 @@ myst:
     * **Creator:** Keithley Instruments
     * **Date:** May 2017
     * **Version/Reference:** Document Number 2182A-900-01 Rev. B
+    * *Note: ITMS uses the Keithley 2182 Nanovoltmeter.*
 
 * **Model 6220 / 6221 AC and DC Current Source Reference Manual**
     * **Creator:** Keithley Instruments, Inc.
@@ -35,6 +36,18 @@ myst:
     * **Creator:** Keithley Instruments (A Tektronix Company)
     * **Edition:** 7th Edition
     * **Subject:** Precision DC Current, Voltage, and Resistance Measurements.
+
+## **Lake Shore Cryotronics**
+
+* **Model 340 Temperature Controller User's Manual**
+    * **Creator:** Lake Shore Cryotronics, Inc.
+    * **Date:** 14 May 2009
+    * **Version/Reference:** Rev. 3.3 (Part Number 119-011)
+
+* **Model 350 Temperature Controller User's Manual**
+    * **Creator:** Lake Shore Cryotronics, Inc.
+    * **Date:** 25 July 2017
+    * **Version/Reference:** Rev. 1.6 (Part Number 119-057)
 
 ## **Keysight Technologies**
 

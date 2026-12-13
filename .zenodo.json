@@ -1,24 +1,24 @@
 {
-  "title": "Integrated Transport Measurement System (ITMS): System Description",
-  "description": "Technical description of the Integrated Transport Measurement System (ITMS), a modular cryogenic platform for high-impedance transport, pyroelectric, and magnetodielectric characterisation in PPMS (14 T) and LN2 environments. Developed at UGC-DAE CSR, Mumbai Centre.",
+  "title": "Integrated Transport Measurement System (Supplementary Material)",
+  "description": "Technical overview of the Integrated Transport Measurement System (ITMS), a modular cryogenic platform for ultra-low to high-impedance electrical transport, pyroelectric, and broadband dielectric/magnetodielectric characterisation in LN2 (77-320 K) and QD PPMS (5-380 K, 14 T) environments. Developed at UGC-DAE CSR, Mumbai Centre.",
   "creators": [
     {
       "name": "Mukherjee, Sudip",
-      "affiliation": "UGC-DAE Consortium for Scientific Research, Mumbai Centre",
+      "affiliation": "UGC-DAE Consortium for Scientific Research, Mumbai Centre, India; Savitribai Phule Pune University, Pune, India",
       "orcid": "0000-0003-4734-9157"
     },
     {
       "name": "Deshmukh, Prathamesh",
-      "affiliation": "UGC-DAE Consortium for Scientific Research, Mumbai Centre",
+      "affiliation": "UGC-DAE Consortium for Scientific Research, Mumbai Centre, India; Savitribai Phule Pune University, Pune, India",
       "orcid": "0009-0008-3278-0837"
     },
     {
       "name": "Mukherjee, Swastika",
-      "affiliation": "UGC-DAE Consortium for Scientific Research, Mumbai Centre"
+      "affiliation": "UGC-DAE Consortium for Scientific Research, Mumbai Centre, India"
     },
     {
       "name": "Kashyap, Srishti",
-      "affiliation": "UGC-DAE Consortium for Scientific Research, Mumbai Centre"
+      "affiliation": "UGC-DAE Consortium for Scientific Research, Mumbai Centre, India"
     }
   ],
   "access_right": "open",
@@ -27,20 +27,15 @@
     "cryogenics",
     "instrumentation",
     "measurement-system",
-    "transport-measurement",
+    "electrical-transport",
     "high-impedance",
-    "pyroelectric"
+    "pyroelectric",
+    "dielectric-spectroscopy",
+    "magnetodielectric",
+    "PPMS",
+    "UGC-DAE CSR Mumbai"
   ],
-  "grants": [
-    {
-      "id": "CRG/2022/005676",
-      "program": "Core Research Grant",
-      "funder": {
-        "name": "Science and Engineering Research Board (SERB)",
-        "acronym": "SERB"
-      }
-    }
-  ],
+  "notes": "Funded under SERB-CRG project grant No. CRG/2022/005676 from the Anusandhan National Research Foundation (ANRF), Department of Science and Technology (DST), Government of India.",
   "upload_type": "publication",
   "publication_type": "technicalnote"
 }

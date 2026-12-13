@@ -2,14 +2,21 @@
 # They are disallowed to prevent content from being used for AI training and to avoid
 # incorrect plagiarism flags on original academic and written work.
 User-agent: AnthropicAI
+User-agent: Turnitin
 User-agent: TurnitinBot
+User-agent: iThenticate
+User-agent: Ouriginal
+User-agent: Urkund
 User-agent: UnicheckBot
 User-agent: PlagScan
 User-agent: PlagTracker
 User-agent: QueText
 User-agent: Plagiarisma
 User-agent: Copyscape
+User-agent: Copyleaks
+User-agent: Compilatio
 User-agent: Scribbr-bot
+User-agent: DrillBit
 User-agent: DrillBitBot
 User-agent: OpenAI
 User-agent: Sogou
@@ -66,16 +73,10 @@ User-agent: YouBot
 User-agent: yandex
 Disallow: /
 
-# The following lines explicitly allow all other user agents to crawl the entire site.
-# This is the default behavior, but it's good practice to be explicit.
-# The _assets directory is disallowed to prevent indexing of style, script, and image files.
-# The Setup directory is also disallowed as it contains build-related files.
+# Allow all other user agents to crawl the documentation pages.
+# Disallow raw Sphinx source files copied into /_sources/.
 User-agent: *
-# Disallow crawling of the assets directory
-Disallow: /assets/
-
-# Disallow crawling of the setup/build directory
-Disallow: /deployment/
+Disallow: /_sources/
 
 # Page sitemap built by sphinx-sitemap (Read the Docs serves this file at the
 # domain root, so crawlers find it here; GitHub Pages ignores a sub-path robots.txt)

@@ -7,4 +7,8 @@ myst:
 
 # Probe 1: Cryogenic Insert
 
-Liquid nitrogen insert (77 K to 320 K) for low-noise transport and pyroelectric current measurements.
+- **Status:** Operational
+- **Environment:** Liquid Nitrogen (`77 K – 320 K`)
+- **Primary Applications:** Low-noise electrical transport and pyroelectric current measurements.
+
+*Further technical details will be added following publication.*

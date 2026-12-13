@@ -1,8 +1,8 @@
-:og:description: Technical description of the Integrated Transport Measurement System (ITMS), a modular cryogenic platform for low-noise transport, high-impedance, pyroelectric and magnetodielectric measurements in liquid nitrogen and Quantum Design PPMS (14 T) environments, developed at UGC-DAE CSR, Mumbai Centre.
+:og:description: Integrated Transport Measurement System (ITMS) at UGC-DAE CSR, Mumbai: cryogenic transport, pyroelectric, and magnetodielectric platform (LN2 & 14 T PPMS).
 
 .. meta::
-   :description: Technical description of the Integrated Transport Measurement System (ITMS), a modular cryogenic platform for low-noise transport, high-impedance, pyroelectric and magnetodielectric measurements in liquid nitrogen and Quantum Design PPMS (14 T) environments, developed at UGC-DAE CSR, Mumbai Centre.
-   :keywords: ITMS, Integrated Transport Measurement System, cryogenic measurement, electrical transport, high impedance, pyroelectric current, dielectric spectroscopy, magnetodielectric, PPMS, liquid nitrogen, UGC-DAE CSR Mumbai
+   :description: Integrated Transport Measurement System (ITMS) at UGC-DAE CSR, Mumbai: cryogenic transport, pyroelectric, and magnetodielectric platform (LN2 & 14 T PPMS).
+   :keywords: ITMS, Integrated Transport Measurement System, cryogenic measurement, electrical transport, delta mode, Keithley 6221, Keithley 2182, Keithley 6517B, Keysight E4980A, Lake Shore 350, high impedance, pyroelectric current, dielectric spectroscopy, magnetodielectric, PPMS, liquid nitrogen, UGC-DAE CSR Mumbai
 
 .. include:: ../../README.md
    :parser: myst_parser.sphinx_
