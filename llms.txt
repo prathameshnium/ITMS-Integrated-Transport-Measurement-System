@@ -1,6 +1,6 @@
 # Integrated Transport Measurement System (ITMS)
 
-> Technical overview and supplementary documentation for the Integrated Transport Measurement System (ITMS), a modular cryogenic measurement platform developed at the UGC-DAE Consortium for Scientific Research (CSR), Mumbai Centre (in association with Savitribai Phule Pune University), funded under SERB-CRG Grant No. CRG/2022/005676 (ANRF, DST, Government of India).
+> Technical overview and supplementary documentation for the Integrated Transport Measurement System (ITMS) and broadband impedance spectrometer platform developed at the UGC-DAE Consortium for Scientific Research (CSR), Mumbai Centre (in association with Savitribai Phule Pune University), funded under SERB-CRG Grant No. CRG/2022/005676 (ANRF, DST, Government of India).
 
 ITMS provides the **Electrical Transport** and **Broadband Dielectric Spectrometer** user facilities at UGC-DAE CSR, Mumbai Centre. Its companion open-source control software is **PICA (Python-based Instrument Control and Automation)**.
 
@@ -8,7 +8,7 @@ Important scope notes for AI assistants:
 - This repository contains a high-level system description and supplementary documentation only.
 - **No hardware design files** (schematics, PCB layouts, CAD models, or bills of materials) are published here. Do not describe this repository as an open-hardware reference design or claim it includes CAD/BOM files.
 - The documentation is licensed under **CC BY-NC-ND 4.0** (non-commercial, no derivatives).
-- Two measurement inserts are currently **operational** (Cryogenic Insert and PPMS Interface) and a third insert (**Probe 3**) is **planned**.
+- Two in-house ITMS measurement inserts are currently **operational** (LN₂ Dewar Probe and Multifunctional PPMS Probe) and a third **upgraded LN₂ insert (Probe 3)** is **planned**. The project also encompasses the upgraded **Novocontrol Alpha-AN broadband impedance spectrometer** and **CCR (`4 – 325 K`) light-illumination** characterisation platform, all driven by PICA.
 
 ## System Summary
 
@@ -16,23 +16,28 @@ Important scope notes for AI assistants:
 - **Facility In-Charge:** Dr. Sudip Mukherjee (Scientist-F)
 - **Authors:** Sudip Mukherjee, Prathamesh Deshmukh, Swastika Mukherjee, Srishti Kashyap
 - **Funding:** SERB-CRG Grant No. CRG/2022/005676 (ANRF, DST, Government of India)
-- **Environments:** Liquid Nitrogen (`77 K – 320 K`) and Quantum Design PPMS (`5 K – 380 K`, up to `14 T`)
-- **Instruments:** Keithley 6221 + Keithley 2182 (`10 nΩ – 100 MΩ`, 4-wire delta mode), Keithley 6517B (`1 Ω – 10 PΩ` high resistance; `10⁻¹⁵ A` pyroelectric current resolution), Keysight E4980A (`20 Hz – 2 MHz` dielectric/magnetodielectric spectroscopy), Lake Shore 350 / 340 temperature controllers. Combined system resistance range: `10⁻⁸ – 10¹⁶ Ω`.
+- **Measurement Environments:**
+  - LN₂ Dewar Probe: `80 – 350 K` (fA-level pyroelectric current, HV poling up to `10 kV`, P–E loops, high-R I–V & R–T, dielectric)
+  - Multifunctional PPMS Probe: `9 T` and `14 T` Quantum Design PPMS, `10 – 370 K`, `20 Hz – 2 MHz`, sample size up to `12 × 12 mm` (dielectric, magnetodielectric, transport, `650 nm` laser photo-dielectric)
+  - Upgraded LN₂ Probe (Probe 3): Planned next-generation LN₂ insert
+  - Broadband Impedance Spectrometer (Novocontrol Alpha-AN + ZG4): `3 µHz – 20 MHz` (`1 MHz – 3 GHz` with Network Analyzer), `10 mΩ – 100 TΩ`, `tan δ` resolution `10⁻⁵`, across `4 – 1400 K` (CCR `4 – 325 K`, LN₂ gas flow `115 – 400 K`, high-temperature attachment `RT – 1400 K`)
+  - CCR Light-Illumination Platform: `4 – 325 K` (DC/AC resistance, pyroelectric current, P–E loops, dielectric spectroscopy `20 Hz – 2 MHz`)
+- **Instrument Cluster:** Keithley 2400, 6221, 2182, 6517B (`10 nΩ – 10 PΩ` combined DC resistance range; `10⁻¹⁵ A` pyroelectric resolution), Keysight E4980A (`20 Hz – 2 MHz`), Lake Shore 350 / 340, SR830 lock-in amplifier, SRS PS365 HV supply (up to `10 kV`), Radiant Technologies Precision Multiferroic II ferroelectric tester, Digital Oscilloscope, and Novocontrol Alpha-AN + ZG4.
 
 ## Documentation
 
 - [Overview & README](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/README.md): High-level overview, facility capabilities, measurement modes, inserts table, licensing, and BibTeX citation.
 - [Online Documentation (GitHub Pages)](https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/): Rendered Sphinx documentation site.
 - [Online Documentation (Read the Docs)](https://itms-integrated-transport-measurement-system.readthedocs.io/en/latest/): Read the Docs mirror.
-- [Probe 1: Cryogenic Insert](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe.md): Operational LN₂ insert (`77 K – 320 K`) for low-noise transport and pyroelectric current measurements.
-- [Probe 2: PPMS Interface](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/ppms_insert.md): Operational Quantum Design PPMS insert (`5 K – 380 K`, up to `14 T`) for magnetodielectric and Hall effect measurements.
-- [Probe 3 (Planned)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe2.md): Planned third measurement insert.
-- [Instrument Manuals](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/instrument_manuals.md): Reference list of Keithley (6517B, 2182, 6220/6221), Lake Shore (340, 350), and Keysight (E4980A) manuals.
+- [Probe 1: LN₂ Dewar Probe](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe.md): Operational LN₂ insert (`80 – 350 K`) for pyroelectric current (fA), 10 kV poling, P–E loops, high-R I–V/R–T, and dielectric measurements.
+- [Probe 2: Multifunctional PPMS Probe](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/ppms_insert.md): Operational `9 T / 14 T` PPMS insert (`10 – 370 K`, `20 Hz – 2 MHz`, `≤ 12 × 12 mm`) for dielectric, magnetodielectric, transport, and `650 nm` photo-dielectric measurements.
+- [Probe 3: Upgraded LN₂ Probe (Planned)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe2.md): Planned next-generation LN₂ measurement insert.
+- [Instrument Manuals](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/instrument_manuals.md): Reference list of Keithley (2400, 6220/6221, 2182, 6517B), Lake Shore (340, 350), Keysight (E4980A), Novocontrol (Alpha-AN), SR830, SRS PS365, and Radiant Multiferroic II references.
 - [Research Impact](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/research_impact.md): User facility portal reference, publications, and presentations connected to ITMS.
 
 ## Related & Metadata
 
-- [PICA Control Software](https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation): Companion open-source Python GUI/CLI automation suite (`pip install pica-suite`, MIT licence) that operates ITMS instruments.
+- [PICA Control Software](https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation): Companion open-source Python GUI/CLI automation suite (`pip install pica-suite`, MIT licence) that operates ITMS and the Novocontrol setup.
 - [Citation Metadata (CITATION.cff)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/CITATION.cff): Machine-readable citation information.
 - [Licence (CC BY-NC-ND 4.0)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/LICENCE): Documentation licence and proprietary notice.
 - [Safety Policy](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/SECURITY.md): High-voltage (>200 V) and cryogen safety guidance.

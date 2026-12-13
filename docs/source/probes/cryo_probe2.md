@@ -1,12 +1,13 @@
 ---
 myst:
   html_meta:
-    description: "ITMS Probe 3: planned third measurement insert of the Integrated Transport Measurement System."
-    keywords: "ITMS, measurement insert, cryogenic probe, UGC-DAE CSR Mumbai"
+    description: "ITMS Probe 3: planned next-generation liquid nitrogen measurement insert improving upon the current LN2 dewar probe."
+    keywords: "ITMS, LN2 probe, cryogenic insert, planned upgrade, UGC-DAE CSR Mumbai"
 ---
 
-# Probe 3 (Planned)
+# Probe 3: Upgraded LN₂ Probe (Planned)
 
 - **Status:** Planned
+- **Environment:** Liquid Nitrogen
 
-*Description will be added once the insert is completed.*
+A separate, next-generation LN₂ measurement insert planned as an upgrade over the current LN₂ dewar probe. *Further details will be added once completed.*

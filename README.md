@@ -1,6 +1,6 @@
 # Integrated Transport Measurement System (Supplementary Material)
 
-**Modular cryogenic measurement platform for electrical transport, pyroelectric, and broadband dielectric / magnetodielectric characterisation** (LN₂ 77–320 K and QD PPMS 5–380 K, up to 14 T) at UGC-DAE CSR, Mumbai Centre.
+**Modular cryogenic measurement platform for electrical transport, pyroelectric, ferroelectric, photo-dielectric, and broadband dielectric / magnetodielectric characterisation** (LN₂ `80–350 K`, QD PPMS `10–370 K` up to `9 T / 14 T`, and CCR / broadband impedance stages `4–1400 K`) at UGC-DAE CSR, Mumbai Centre.
 
 **Documentation:** [GitHub Pages](https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/) · [Read the Docs](https://itms-integrated-transport-measurement-system.readthedocs.io/en/latest/) · **Control Software:** [PICA Suite](https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation)
 
@@ -30,22 +30,25 @@ This repository provides a concise **technical overview** of the ITMS, the modul
 The associated software, **[Python-based Instrument Control and Automation (PICA)](https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation)**, is maintained in a separate repository to ensure modularity.
 
 ## 2. Facility Capabilities
-The hardware comprises **two operational** measurement inserts (probes) optimised for **Liquid Nitrogen (77 K – 320 K)** and **Quantum Design PPMS (5 K – 380 K, up to 14 T)** environments, with a **third insert planned**. Temperature control and sensing are supported via Lake Shore 350/340 controllers and the PPMS platform.
+The platform combines **two operational** in-house ITMS measurement inserts (**LN₂ dewar probe**, `80 – 350 K`, and **multifunctional PPMS probe**, `10 – 370 K` in `9 T` and `14 T` Quantum Design PPMS), with a **third upgraded LN₂ insert planned**, together with an upgraded **Novocontrol broadband impedance spectrometer** (`4 – 1400 K`) and a **CCR (`4 – 325 K`) light-illumination** characterisation setup — all operated via PICA.
 
 ### Measurement Modes
-1.  **Ultra-Low Resistance:** 4-Wire Delta Mode using **Keithley 6221 / 2182** (`10 nΩ – 100 MΩ`, cancelling thermal EMFs).
-2.  **High Impedance / Electrometry:** High-resistance transport using **Keithley 6517B** (`1 Ω – 10 PΩ`; combined system resistance range `10⁻⁸ – 10¹⁶ Ω`).
-3.  **Dielectric and Magnetodielectric Spectroscopy:** Frequency-dependent profiling using **Keysight E4980A** (`20 Hz – 2 MHz`).
-4.  **Pyroelectric Characterisation:** Spontaneous polarisation and pyroelectric current measurement using **Keithley 6517B** (`10⁻¹⁵ A` resolution).
+1.  **DC Resistance (`10 nΩ – 10 PΩ`):** 4-wire Delta Mode (**Keithley 6221 / 2182**), general I–V / R–T (**Keithley 2400**), and high-impedance electrometry (**Keithley 6517B**).
+2.  **AC Resistance / Transport:** Lock-in transport measurements (**SR830** + **Keithley 6221**).
+3.  **Dielectric, Magnetodielectric & Photo-dielectric Spectroscopy:** Frequency-dependent profiling using **Keysight E4980A** (`20 Hz – 2 MHz`), including **650 nm laser** photo-dielectric measurements on the PPMS probe and light-illumination characterisation in the CCR (`4 – 325 K`).
+4.  **Pyroelectric & Ferroelectric Characterisation:** Pyroelectric current to the fA level (**Keithley 6517B**), high-voltage poling up to **10 kV** (**SRS PS365**), and **P–E loops** (**Radiant Technologies Precision Multiferroic II**).
+5.  **Broadband Impedance Spectroscopy:** **Novocontrol Alpha-AN + ZG4** (`3 µHz – 20 MHz`; `1 MHz – 3 GHz` with Network Analyzer; impedance `10 mΩ – 100 TΩ`; `tan δ` resolution `10⁻⁵`; `ε′`, `ε″`, electric modulus, AC conductivity, `C–V`) across **4 – 1400 K** (CCR `4 – 325 K`, LN₂ gas flow `115 – 400 K`, high-temperature attachment `RT – 1400 K`).
+
+**Instrument Cluster:** Keithley 2400, 6221, 2182, 6517B · Keysight E4980A · Lake Shore 350 / 340 · SR830 Lock-In Amplifier · SRS PS365 HV Supply · Radiant Technologies Precision Multiferroic II Ferroelectric Tester · Digital Oscilloscope · Novocontrol Alpha-AN + ZG4.
 
 ## 3. Measurement Inserts
-The system uses the following measurement inserts (probes):
+The ITMS hardware uses the following in-house measurement inserts (probes):
 
 | Component Name | Environment | Primary Application | Status |
 | :--- | :--- | :--- | :--- |
-| **[Cryogenic Insert](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe.md)** | Liquid Nitrogen (77 K – 320 K) | Low-Noise Transport, Pyroelectric Current | **Operational** |
-| **[PPMS Interface](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/ppms_insert.md)** | QD PPMS (5 K – 380 K, 14 T) | Magnetodielectric, Hall Effect | **Operational** |
-| **[Probe 3](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe2.md)** | *Planned* | *Planned* | **Planned** |
+| **[LN₂ Dewar Probe](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe.md)** | Liquid Nitrogen (`80 – 350 K`) | Pyroelectric Current (fA), Poling (`10 kV`), P–E Loops, High-R I–V / R–T, Dielectric | **Operational** |
+| **[Multifunctional PPMS Probe](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/ppms_insert.md)** | QD PPMS (`10 – 370 K`, `9 T / 14 T`) | Dielectric (`20 Hz – 2 MHz`), Magnetodielectric, Photo-dielectric (`650 nm`), Transport (`≤ 12 × 12 mm`) | **Operational** |
+| **[Upgraded LN₂ Probe (Probe 3)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe2.md)** | Liquid Nitrogen | Next-generation LN₂ insert (improved over current LN₂ probe) | **Planned** |
 
 ---
 
@@ -85,4 +88,4 @@ If you refer to this system or its documentation in your research, please cite:
 
 ---
 
-<sub>**Keywords:** Integrated Transport Measurement System · ITMS · cryogenic measurement platform · electrical transport · ultra-low resistance · delta mode · high impedance · electrometry · pyroelectric current · broadband dielectric spectroscopy · magnetodielectric · Hall effect · Keithley 6221 · Keithley 2182 · Keithley 6517B · Keysight E4980A · Lake Shore 350 · Lake Shore 340 · Quantum Design PPMS · liquid nitrogen cryostat · condensed matter physics · materials characterisation · UGC-DAE CSR Mumbai · PICA</sub>
+<sub>**Keywords:** Integrated Transport Measurement System · ITMS · cryogenic measurement platform · electrical transport · ultra-low resistance · delta mode · AC resistance · high impedance · electrometry · pyroelectric current · ferroelectric · P-E loops · high-voltage poling · photo-dielectric · broadband dielectric spectroscopy · broadband impedance spectroscopy · magnetodielectric · Keithley 2400 · Keithley 6221 · Keithley 2182 · Keithley 6517B · Keysight E4980A · Lake Shore 350 · Lake Shore 340 · SR830 lock-in · SRS PS365 · Radiant Multiferroic II · Novocontrol Alpha-AN · Quantum Design PPMS · CCR · liquid nitrogen cryostat · condensed matter physics · materials characterisation · UGC-DAE CSR Mumbai · PICA</sub>

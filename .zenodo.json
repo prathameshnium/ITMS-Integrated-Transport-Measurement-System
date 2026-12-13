@@ -1,6 +1,6 @@
 {
   "title": "Integrated Transport Measurement System (Supplementary Material)",
-  "description": "Technical overview of the Integrated Transport Measurement System (ITMS), a modular cryogenic platform for ultra-low to high-impedance electrical transport, pyroelectric, and broadband dielectric/magnetodielectric characterisation in LN2 (77-320 K) and QD PPMS (5-380 K, 14 T) environments. Developed at UGC-DAE CSR, Mumbai Centre.",
+  "description": "Technical overview of the Integrated Transport Measurement System (ITMS) and broadband impedance spectrometer platform at UGC-DAE CSR, Mumbai Centre: modular cryogenic platform for DC/AC transport, pyroelectric, ferroelectric (P-E loops, 10 kV poling), photo-dielectric (650 nm), and broadband dielectric/magnetodielectric characterisation across LN2 (80-350 K), 9/14 T QD PPMS (10-370 K), and CCR/Novocontrol stages (4-1400 K).",
   "creators": [
     {
       "name": "Mukherjee, Sudip",
@@ -30,9 +30,14 @@
     "electrical-transport",
     "high-impedance",
     "pyroelectric",
+    "ferroelectric",
+    "photo-dielectric",
     "dielectric-spectroscopy",
+    "broadband-impedance-spectroscopy",
     "magnetodielectric",
     "PPMS",
+    "CCR",
+    "Novocontrol",
     "UGC-DAE CSR Mumbai"
   ],
   "notes": "Funded under SERB-CRG project grant No. CRG/2022/005676 from the Anusandhan National Research Foundation (ANRF), Department of Science and Technology (DST), Government of India.",

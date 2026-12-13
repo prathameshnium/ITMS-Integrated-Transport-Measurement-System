@@ -1,8 +1,8 @@
 ---
 myst:
   html_meta:
-    description: "Reference list of instrument manuals and datasheets for the instruments used in ITMS — Keithley 6221, 2182, 6517B, Keysight E4980A, and Lake Shore 340/350."
-    keywords: "instrument manuals, Keithley 6221 manual, Keithley 2182 manual, Keithley 6517B manual, Keysight E4980A data sheet, Lake Shore 340 manual, Lake Shore 350 manual, low level measurements"
+    description: "Reference list of instrument manuals and datasheets for ITMS — Keithley 2400/6221/2182/6517B, Keysight E4980A, Lake Shore 340/350, SR830, SRS PS365, Radiant Multiferroic II, and Novocontrol Alpha-AN."
+    keywords: "instrument manuals, Keithley 2400, Keithley 6221, Keithley 2182, Keithley 6517B, Keysight E4980A, Lake Shore 340, Lake Shore 350, SR830 lock-in, SRS PS365, Radiant Multiferroic II, Novocontrol Alpha-AN"
 ---
 
 # Instrument Manuals and Reference Documents
@@ -54,3 +54,17 @@ myst:
 * **E4980A Precision LCR Meter 20 Hz to 2 MHz, E4980AL Precision LCR Meter 20 Hz to 300 kHz/500 kHz/1 MHz – Data Sheet**
     * **Creator:** Keysight Technologies
     * **Type:** Data Sheet
+
+## **Novocontrol Technologies**
+
+* **Alpha-A / Alpha-AN High Performance Frequency Analyzer – User's Manual**
+    * **Creator:** Novocontrol Technologies GmbH & Co. KG
+    * **Type:** User's Manual
+    * **Subject:** Operating instructions and command reference for the Alpha-AN impedance analyzer and ZG4 sample interface (`3 µHz – 20 MHz`, `10 mΩ – 100 TΩ`).
+
+## **Additional Instruments in the ITMS Cluster**
+
+* **Keithley Model 2400 SourceMeter** — DC I–V and mid-range resistance measurements.
+* **Stanford Research Systems SR830 DSP Lock-In Amplifier** — AC resistance and lock-in transport measurements.
+* **Stanford Research Systems PS365 High-Voltage Power Supply** — High-voltage poling (up to `10 kV`).
+* **Radiant Technologies Precision Multiferroic II** — Ferroelectric **P–E** hysteresis loop characterisation.

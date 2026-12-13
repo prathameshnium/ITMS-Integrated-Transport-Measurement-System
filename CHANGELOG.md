@@ -5,8 +5,9 @@ All notable changes to the Integrated Transport Measurement System (ITMS) docume
 ## [2026-12-14]
 
 ### Added
-- Public instrument operating ranges synced with PICA (`10 nΩ – 10 PΩ`, `20 Hz – 2 MHz`, `10⁻¹⁵ A` pyroelectric resolution, and Lake Shore 340/350 manuals).
-- Explicit probe status tracking: 2 operational inserts (Cryogenic Insert, PPMS Interface) and 1 planned insert (Probe 3).
+- Public platform capabilities and instrument cluster summary (Keithley 2400/6221/2182/6517B, Keysight E4980A, Lake Shore 350/340, SR830, SRS PS365 10 kV poling, Radiant Multiferroic II P–E loops, 650 nm photo-dielectric PPMS probe, CCR 4–325 K light-illumination setup, and Novocontrol Alpha-AN + ZG4 broadband impedance spectrometer 4–1400 K).
+- Explicit probe status tracking: 2 operational inserts (LN₂ Dewar Probe `80–350 K`, Multifunctional `9/14 T` PPMS Probe `10–370 K`) and 1 planned upgraded LN₂ insert (Probe 3).
+- Standards-compliant `llms.txt` published at `/llms.txt` for AI search/citation tools.
 - Sphinx layout template with Schema.org JSON-LD structured data for SEO and per-page plagiarism-bot `noindex`/`nofollow`/`noarchive` meta tags.
 - `RSW-2026` presentation entry in `docs/source/research_impact.md`.
 
