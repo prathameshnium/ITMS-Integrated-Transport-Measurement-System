@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you refer to this system or its documentation, please cite it as below."
 title: "Integrated Transport Measurement System (Supplementary Material)"
+abstract: "Technical overview and supplementary documentation for the Integrated Transport Measurement System (ITMS) and broadband impedance spectrometer platform at UGC-DAE CSR, Mumbai Centre, covering modular cryogenic measurement inserts (LN2 80-350 K, 9/14 T QD PPMS 10-370 K), CCR (4-325 K), and Novocontrol Alpha-AN stages (4-1400 K)."
 authors:
   - family-names: "Mukherjee"
     given-names: "Sudip"
@@ -18,5 +19,22 @@ authors:
     given-names: "Srishti"
     affiliation: "UGC-DAE Consortium for Scientific Research, Mumbai Centre, India"
 url: "https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System"
+repository-code: "https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System"
 license: CC-BY-NC-ND-4.0
 date-released: 2026-12-14
+keywords:
+  - "ITMS"
+  - "cryogenics"
+  - "electrical transport"
+  - "delta mode"
+  - "high impedance"
+  - "pyroelectric current"
+  - "ferroelectric"
+  - "photo-dielectric"
+  - "dielectric spectroscopy"
+  - "broadband impedance spectroscopy"
+  - "magnetodielectric"
+  - "PPMS"
+  - "CCR"
+  - "Novocontrol Alpha-AN"
+  - "UGC-DAE CSR Mumbai"

@@ -27,5 +27,5 @@
    :maxdepth: 2
    :caption: Reference:
 
-   instrument_manuals
+   Instrument Manuals <instrument_manuals>
    research_impact

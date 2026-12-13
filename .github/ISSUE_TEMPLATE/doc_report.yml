@@ -12,6 +12,6 @@ body:
     attributes:
       label: Description of the Error
       description: Which page or section contains the error?
-      placeholder: e.g. The temperature range on the PPMS Interface page does not match the README.
+      placeholder: e.g. The temperature range on the Multifunctional PPMS Probe page does not match the README.
     validations:
       required: true

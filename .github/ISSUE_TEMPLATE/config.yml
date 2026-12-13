@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Safety & Laboratory Hazard Policy
+    url: https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/SECURITY.md
+    about: Do NOT open a public issue for safety errors — read SECURITY.md first.
+  - name: PICA Control Software Issues
+    url: https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/issues
+    about: Report software bugs, instrument driver issues, or feature requests in the PICA repository.

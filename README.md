@@ -67,7 +67,7 @@ The documentation in this repository is licensed under [Creative Commons Attribu
 **Proprietary Notice:** This repository contains a **system description** only. Design files and all proprietary institutional files remain the intellectual property of **UGC-DAE CSR, Mumbai Centre**. The content is strictly limited to academic validation metrics and standard operating procedures for open research. No restricted, classified, or export-controlled technical data is hosted here.
 
 ### Disclaimer
-This project is not affiliated with, endorsed by, or connected to Quantum Design Inc. "PPMS" is a trademark of Quantum Design. The ITMS PPMS Interface Component is a custom accessory designed to operate with standard equipment.
+This project is not affiliated with, endorsed by, or connected to Quantum Design Inc. "PPMS" is a trademark of Quantum Design. The ITMS Multifunctional PPMS Probe is a custom accessory designed to operate with standard equipment.
 
 ### Cite this Repository
 If you refer to this system or its documentation in your research, please cite:

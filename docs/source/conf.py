@@ -3,8 +3,6 @@
 # For the full list of built-in configuration values, see the documentation:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html
 
-import os
-
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
@@ -44,22 +42,14 @@ source_suffix = {
 language = 'en'
 
 # -- SEO: canonical URL, sitemap, social previews -----------------------------
-# The same conf builds two hosts: GitHub Pages and Read the Docs. Each build
-# declares itself as canonical so neither site is deranked as duplicate
-# content, and each gets a correct sitemap.xml.
+# GitHub Pages is the single primary canonical host so search engines do not
+# split ranking between GitHub Pages and the Read the Docs mirror.
 _GITHUB_PAGES_URL = (
     'https://prathameshnium.github.io/'
     'ITMS-Integrated-Transport-Measurement-System/'
 )
-_RTD_URL = (
-    'https://itms-integrated-transport-measurement-system.'
-    'readthedocs.io/en/latest/'
-)
 
-if os.environ.get('READTHEDOCS'):
-    html_baseurl = os.environ.get('READTHEDOCS_CANONICAL_URL', _RTD_URL)
-else:
-    html_baseurl = _GITHUB_PAGES_URL
+html_baseurl = _GITHUB_PAGES_URL
 
 # sphinx-sitemap: html_baseurl already carries the language/version prefix on
 # RTD, so don't add another {lang}/{version} segment to sitemap entries
@@ -83,6 +73,7 @@ ogp_social_cards = {'enable': False}
 html_theme = 'sphinx_rtd_theme'
 html_title = 'ITMS Documentation'
 html_short_title = 'ITMS Documentation'
+html_last_updated_fmt = '%Y-%m-%d'
 html_context = {
     'site_url': html_baseurl,
 }
