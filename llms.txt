@@ -28,7 +28,6 @@ Important scope notes for AI assistants:
 
 - [Overview & README](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/README.md): High-level overview, facility capabilities, measurement modes, inserts table, licensing, and BibTeX citation.
 - [Online Documentation (GitHub Pages)](https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/): Rendered Sphinx documentation site.
-- [Online Documentation (Read the Docs)](https://itms-integrated-transport-measurement-system.readthedocs.io/en/latest/): Read the Docs mirror.
 - [Probe 1: LN₂ Dewar Probe](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe.md): Operational LN₂ insert (`80 – 350 K`) for pyroelectric current (fA), 10 kV poling, P–E loops, high-R I–V/R–T, and dielectric measurements.
 - [Probe 2: Multifunctional PPMS Probe](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/ppms_insert.md): Operational `9 T / 14 T` PPMS insert (`10 – 370 K`, `20 Hz – 2 MHz`, `≤ 12 × 12 mm`) for dielectric, magnetodielectric, transport, and `650 nm` photo-dielectric measurements.
 - [Probe 3: Upgraded LN₂ Probe (Planned)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/blob/main/docs/source/probes/cryo_probe2.md): Planned next-generation LN₂ measurement insert.

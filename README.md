@@ -2,7 +2,7 @@
 
 **Modular cryogenic measurement platform for electrical transport, pyroelectric, ferroelectric, photo-dielectric, and broadband dielectric / magnetodielectric characterisation** (LN₂ `80–350 K`, QD PPMS `10–370 K` up to `9 T / 14 T`, and CCR / broadband impedance stages `4–1400 K`) at UGC-DAE CSR, Mumbai Centre.
 
-**Documentation:** [GitHub Pages](https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/) · [Read the Docs](https://itms-integrated-transport-measurement-system.readthedocs.io/en/latest/) · **Control Software:** [PICA Suite](https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation)
+**Documentation:** [GitHub Pages](https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/) · **Control Software:** [PICA Suite](https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation)
 
 ![Project Inception](https://img.shields.io/badge/Project_Inception-June_2022-blue?style=flat-square)
 ![Project Age](https://img.shields.io/badge/Project_Age-4%2B_Years-success?style=flat-square)
@@ -10,7 +10,9 @@
 [![Software](https://img.shields.io/badge/Software-PICA_Suite-blue?style=flat-square)](https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation)
 [![Docs Build](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/actions/workflows/sphinx-build.yml/badge.svg)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/actions/workflows/sphinx-build.yml)
 [![Link Check](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/actions/workflows/link-check.yml/badge.svg)](https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System/actions/workflows/link-check.yml)
+<!-- TODO: Re-enable Read the Docs badge and mirror link once imported on readthedocs.org (config ready in .readthedocs.yaml):
 [![Read the Docs](https://img.shields.io/readthedocs/itms-integrated-transport-measurement-system/latest?style=flat-square&logo=readthedocs&logoColor=white)](https://itms-integrated-transport-measurement-system.readthedocs.io/en/latest/)
+-->
 
 The ITMS is an indigenously developed system designed for novel and advanced characterisation, implemented using a low-cost, modular experimental setup.
 
